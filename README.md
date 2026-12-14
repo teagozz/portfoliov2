@@ -1,43 +1,27 @@
-# Repositório
+# Thiago Jardim · Sites para o comércio local
 
-Este repositório contém um projeto web simples com página(s) estática(s) em HTML, estilos em CSS e comportamento em JavaScript.
+Portfólio publicado em https://thiagojardim.dev (Vercel)
 
-## Linguagens utilizadas
+Site em HTML, CSS e JavaScript puros (sem bibliotecas), hospedado na Vercel.
 
-- HTML
-- CSS
-- JavaScript
+- `index.html`: o portfólio
+- `projetos.html`: todos os projetos, com filtro Comércio/Saúde
+- `orcamento.html`: página "Monte o site da sua loja", que manda o pedido de orçamento pelo WhatsApp ou por e-mail
+- `css/style.css`: visual das duas páginas
+- `javascript/config.js`: WhatsApp e e-mail de contato
+- `javascript/script.js`: menu e animações do portfólio
+- `javascript/orcamento.js`: monta a mensagem do orçamento
+- `img/projetos/`: capturas de tela dos sites das lojas
 
-> O projeto também possui um arquivo `package.json` com dependências de Node.js (`animejs` e `express`)
+## Contato pelo WhatsApp
 
-## Estrutura de arquivos
+Em `javascript/config.js`, preencha `whatsapp` com o número (DDI + DDD, só números).
+Enquanto estiver vazio, o botão "Enviar pelo WhatsApp" não aparece no orçamento.
 
-```
-├── 📁 css
-│   └── 🎨 style.css
-├── 📁 img
-│   ├── 🖼️ bg-image-dark.jpg
-│   ├── 🖼️ bg-image-light.jpg
-│   ├── 🖼️ letra-d.png
-│   └── 🖼️ thiago.JPEG
-├── 📁 javascript
-│   └── 📄 script.js
-├── 📝 README.md
-├── 🌐 index.html
-├── ⚙️ package-lock.json
-└── ⚙️ package.json
+## Ver localmente
+
+```bash
+python3 -m http.server 8000
 ```
 
-## Descrição dos arquivos
-
-- `HTML/index.html`: página principal do projeto.
-- `HTML/contato.html`: página de contato.
-- `CSS/style.css`: estilos do site.
-- `JAVASCRIPT/script.js`: scripts JavaScript para interatividade.
-- `IMG/`: pasta para imagens do projeto.
-- `package.json`: arquivo de configuração de pacotes do Node.js.
-- `package-lock.json`: bloqueio exato de versões das dependências.
-
-## Como usar
-
-1. Abra `HTML/index.html` em um navegador para visualizar o site.
+Depois abra http://localhost:8000

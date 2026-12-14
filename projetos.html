@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | Thiago Jardim, desenvolvedor</title>
+    <meta name="description"
+        content="Sites de demonstração que Thiago Jardim criou para lojas e clínicas do interior de Minas: abra, navegue e teste.">
+    <meta property="og:title" content="Projetos | Thiago Jardim, desenvolvedor">
+    <meta property="og:description"
+        content="Catálogo com preços, pedido no WhatsApp e painel para você mesmo atualizar. Sites feitos sob medida para lojas, clínicas e profissionais do interior de Minas.">
+    <meta property="og:image" content="https://thiagojardim.dev/img/projetos/encaixe-desk.jpg">
+    <meta name="theme-color" content="#f3f0e7">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css?v=9">
+</head>
+
+<body>
+    <a class="pular" href="#lista">Pular para os projetos</a>
+
+    <header class="topo">
+        <a class="marca" href="/" aria-label="Thiago Jardim, início">
+            <span class="marca-selo" aria-hidden="true">tj</span>
+            <span class="marca-nome">Thiago Jardim<small>Desenvolvedor</small></span>
+        </a>
+        <nav class="menu" aria-label="Seções">
+            <a href="/#sobre">Sobre</a>
+            <a href="/projetos" class="ativo" aria-current="page">Projetos</a>
+            <a href="/#como-funciona">Como funciona</a>
+        </nav>
+        <a class="botao botao-pequeno" href="/orcamento">Quero um site</a>
+    </header>
+
+    <main class="pagina-projetos">
+        <header class="projetos-topo">
+            <a class="voltar" href="/">← Início</a>
+            <h1>Projetos</h1>
+            <p>Sites de demonstração que criei para mostrar o que dá para fazer por uma loja ou clínica. Cada um tem visual próprio e foi
+                pensado para o jeito de cada negócio atender. Abra, navegue e teste à vontade.</p>
+            <p class="aviso-demo">Os negócios destas demonstrações são fictícios, criados para mostrar o meu trabalho. A exceção é a Drogaria Oliveiras: uma demonstração feita para a farmácia, que não é o site oficial dela.</p>
+            <div class="filtros" role="group" aria-label="Filtrar projetos">
+                <button type="button" class="filtro" data-filtro="todos" aria-pressed="true">Todos <span>7</span></button>
+                <button type="button" class="filtro" data-filtro="comercio" aria-pressed="false">Comércio <span>4</span></button>
+                <button type="button" class="filtro" data-filtro="saude" aria-pressed="false">Saúde <span>3</span></button>
+            </div>
+        </header>
+
+        <div class="grade-projetos" id="lista">
+                <article class="caso caso-card" data-cat="saude" style="--cor: #a83a24; --cor-clara: #f6ddd6;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Dr. Lucas Andrade Ferraz</span></div>
+                            <img src="/img/projetos/lucas-desk.jpg" alt="Página inicial do site do Consultório Dr. Lucas Andrade Ferraz" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/lucas-cel.jpg" alt="Site do Consultório Dr. Lucas Andrade Ferraz no celular" loading="lazy" width="390" height="844"></figure>
+                    </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Odontologia · consultório fictício</p>
+                        <h2>Dr. Lucas Andrade Ferraz</h2>
+                        <p>Consultório de dentista claro e sóbrio, com um cartão de retorno no topo que já mostra os próximos horários livres da agenda.</p>
+                        <p class="caso-destaque"><span>Destaque</span> Agendamento online: o paciente escolhe o dia e a hora entre os horários livres de verdade, e o dentista confirma tudo num painel de recepção.</p>
+                        <a class="caso-link" href="https://dr-lucas-ferraz.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="caso caso-card" data-cat="saude" style="--cor: #1f7a3a; --cor-clara: #fde6b0;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Clínica Encaixe</span></div>
+                            <img src="/img/projetos/encaixe-desk.jpg" alt="Página inicial do site da Clínica Encaixe" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/encaixe-cel.jpg" alt="Site da Clínica Encaixe no celular" loading="lazy" width="390" height="844"></figure>
+                    </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Desenvolvimento infantil · clínica fictícia</p>
+                        <h2>Clínica Encaixe</h2>
+                        <p>Especialidades para crianças e adolescentes, com um quebra-cabeça que se monta no topo, equipe em carrossel e a trilha do atendimento que se desenha com a rolagem.</p>
+                        <p class="caso-destaque"><span>Destaque</span> “Por onde começar?”: a família marca o que observa na criança e vê quais especialidades costumam ajudar, com a mensagem pronta para o WhatsApp.</p>
+                        <a class="caso-link" href="https://clinica-encaixe.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="caso caso-card" data-cat="saude" style="--cor: #0f4b45; --cor-clara: #e8dcc2;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Vale Viver</span></div>
+                            <img src="/img/projetos/valeviver-desk.jpg" alt="Página inicial do site da Vale Viver" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/valeviver-cel.jpg" alt="Site da Vale Viver no celular" loading="lazy" width="390" height="844"></figure>
+                    </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Saúde integrativa · clínica fictícia</p>
+                        <h2>Vale Viver</h2>
+                        <p>Clínica multiprofissional em verde e dourado: o relevo do vale se desenha na entrada e o manifesto acende palavra por palavra enquanto a pessoa rola a página.</p>
+                        <p class="caso-destaque"><span>Destaque</span> Roda Viver: a pessoa dá uma nota para seis áreas da saúde, a roda muda de forma na hora e o site indica quais profissionais podem ajudar.</p>
+                        <a class="caso-link" href="https://vale-viver.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="caso caso-card" data-cat="comercio" style="--cor: #6b2fb3; --cor-clara: #eadcff;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Drogaria Oliveiras</span></div>
+                            <img src="/img/projetos/drogaria-desk.jpg" alt="Página inicial do site da Drogaria Oliveiras" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/drogaria-cel.jpg" alt="Site da Drogaria Oliveiras no celular" loading="lazy" width="390" height="844"></figure>
+                    </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Farmácia · Coronel Murta</p>
+                        <h2>Drogaria Oliveiras</h2>
+                        <p>Busca por sintoma e categoria (dor e febre, gripe, infantil, uso contínuo), serviços da farmácia e mapa para chegar.</p>
+                        <p class="caso-destaque"><span>Destaque</span> Regras da Anvisa no próprio catálogo: remédio que exige receita aparece sem preço e com orientação para falar com a farmacêutica.</p>
+                        <a class="caso-link" href="https://drogaria-oliveiras.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="caso caso-card" data-cat="comercio" style="--cor: #2a411d; --cor-clara: #f6d0bb;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Porteira Pet &amp; Agro</span></div>
+                            <img src="/img/projetos/porteira-desk.jpg" alt="Página inicial do site da Porteira Pet &amp; Agro" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/porteira-cel.jpg" alt="Site da Porteira Pet &amp; Agro no celular" loading="lazy" width="390" height="844"></figure>
+                    </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Pet &amp; agro · loja fictícia</p>
+                        <h2>Porteira Pet &amp; Agro</h2>
+                        <p>Logo na entrada o cliente escolhe uma de duas portas, <em>“Para o seu pet”</em> ou <em>“Para sua criação”</em>, e a loja mostra só o que interessa a ele.</p>
+                        <p class="caso-destaque"><span>Destaque</span> Calculadora de ração: diz quanto o animal come por dia e em quantos dias o saco acaba.</p>
+                        <a class="caso-link" href="https://porteira-pet.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="caso caso-card" data-cat="comercio" style="--cor: #14233f; --cor-clara: #ffd2a8;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Kanteiro Material de Construção</span></div>
+                            <img src="/img/projetos/kanteiro-desk.jpg" alt="Página inicial do site do Kanteiro Material de Construção" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/kanteiro-cel.jpg" alt="Site do Kanteiro Material de Construção no celular" loading="lazy" width="390" height="844"></figure>
+                    </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Material de construção · loja fictícia</p>
+                        <h2>Kanteiro Material de Construção</h2>
+                        <p>Visual de planta de obra, com 13 departamentos, de hidráulica a eucalipto tratado, e uma vitrine de ofertas com contagem regressiva.</p>
+                        <p class="caso-destaque"><span>Destaque</span> Calculadora de obra: informa a parede, o piso ou a pintura e já sabe quantos tijolos, sacos e latas levar.</p>
+                        <a class="caso-link" href="https://kanteiro.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="caso caso-card" data-cat="comercio" style="--cor: #1d4ed8; --cor-clara: #fde9a6;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Casa Firme</span></div>
+                            <img src="/img/projetos/casafirme-desk.jpg" alt="Página inicial do site da Casa Firme" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/casafirme-cel.jpg" alt="Site da Casa Firme no celular" loading="lazy" width="390" height="844"></figure>
+                    </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Material de construção · loja fictícia</p>
+                        <h2>Casa Firme</h2>
+                        <p>Catálogo com busca grande, departamentos na barra azul e filtro de ofertas. Do alicerce ao acabamento, tudo achado em poucos toques.</p>
+                        <p class="caso-destaque"><span>Destaque</span> Orçamento: o cliente junta vários itens, escolhe entrega na obra ou retirada e manda tudo de uma vez.</p>
+                        <a class="caso-link" href="https://casa-firme-tau.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+        </div>
+    </main>
+
+    <!-- ============ CONTATO ============ -->
+    <footer class="rodape" id="contato">
+        <div class="rodape-cta">
+            <h2>Gostou? <br>Vamos fazer o seu.</h2>
+            <p>Marque o que o seu negócio precisa e receba o orçamento pelo WhatsApp ou por e-mail, sem
+                compromisso.</p>
+            <div class="rodape-botoes">
+                <a class="botao botao-lima" href="/orcamento">Montar meu orçamento</a>
+                <a class="botao botao-linha-clara" href="https://wa.me/5531983202569?text=Oi%2C%20Thiago!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20site%20para%20o%20meu%20neg%C3%B3cio."
+                    target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+            </div>
+        </div>
+        <div class="rodape-base">
+            <p>© <span id="ano">2026</span> Thiago Dias Jardim</p>
+            <nav aria-label="Redes">
+                <a href="mailto:forbusinessthiago@gmail.com">E-mail</a>
+                <a href="https://www.instagram.com/thiagodiasdev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.linkedin.com/in/thiagodjardim/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/thiagojardimdev" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="/javascript/config.js?v=6"></script>
+    <script src="/javascript/script.js?v=6" defer></script>
+</body>
+
+</html>

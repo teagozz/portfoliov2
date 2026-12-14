@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monte o seu site | Thiago Jardim, desenvolvedor</title>
+    <meta name="description"
+        content="Marque o que o seu negócio precisa e receba o orçamento do site pelo WhatsApp ou por e-mail, sem compromisso.">
+    <meta property="og:title" content="Monte o seu site | Thiago Jardim, desenvolvedor">
+    <meta property="og:description"
+        content="Marque o que o seu negócio precisa e receba o orçamento do site pelo WhatsApp ou por e-mail.">
+    <meta property="og:image" content="https://thiagojardim.dev/img/projetos/encaixe-desk.jpg">
+    <meta name="theme-color" content="#f3f0e7">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css?v=9">
+</head>
+
+<body>
+    <header class="topo">
+        <a class="marca" href="/" aria-label="Thiago Jardim, voltar ao início">
+            <span class="marca-selo" aria-hidden="true">tj</span>
+            <span class="marca-nome">Thiago Jardim<small>Desenvolvedor</small></span>
+        </a>
+        <a class="voltar" href="/">← Voltar ao portfólio</a>
+    </header>
+
+    <main class="orc">
+        <header class="orc-topo">
+            <p class="etiqueta"><span class="ponto" aria-hidden="true"></span> Orçamento sem compromisso</p>
+            <h1>Monte o site do <mark class="marcador">seu negócio.</mark></h1>
+            <p>Marque o que faz sentido para o seu negócio e me mande a lista pelo WhatsApp ou por e-mail. Não sabe o que
+                escolher? Deixe em branco que a gente decide junto na conversa.</p>
+        </header>
+
+        <div class="orc-grade">
+            <form class="orc-form" id="orc-form" novalidate>
+                <section class="orc-bloco" aria-labelledby="bloco-1">
+                    <h2 id="bloco-1"><span aria-hidden="true">1</span> Sobre o seu negócio</h2>
+                    <div class="orc-campos">
+                        <label class="campo">Seu nome
+                            <input name="nome" type="text" autocomplete="name" placeholder="Como posso te chamar?">
+                        </label>
+                        <label class="campo">Nome do negócio
+                            <input name="loja" type="text" autocomplete="organization" placeholder="Ex.: Casa das Rações, Consultório Ana Lima">
+                        </label>
+                        <label class="campo">Cidade
+                            <input name="cidade" type="text" autocomplete="address-level2" placeholder="Ex.: Ipatinga">
+                        </label>
+                        <label class="campo">O que vende ou faz
+                            <input name="ramo" type="text" placeholder="Ex.: material de construção, psicologia">
+                        </label>
+                    </div>
+                </section>
+
+                <section class="orc-bloco" aria-labelledby="bloco-2">
+                    <h2 id="bloco-2"><span aria-hidden="true">2</span> Que tipo de site?</h2>
+                    <div class="tipos" role="radiogroup" aria-labelledby="bloco-2">
+                        <label class="opcao opcao-tipo"><input type="radio" name="tipo" value="Site de apresentação"><span><em>Como a Vale Viver e a Clínica Encaixe</em><strong>Site de apresentação</strong><small>Mostra quem você é, o que faz, fotos, endereço e contato. Bom para clínicas, psicólogos, nutricionistas e outros profissionais.</small></span></label>
+                        <label class="opcao opcao-tipo"><input type="radio" name="tipo" value="Vitrine com pedido no WhatsApp"><span><em>Como a Porteira e o Kanteiro</em><strong>Vitrine com pedido no WhatsApp</strong><small>Catálogo com fotos e preços. O cliente escolhe e o pedido chega pronto no seu WhatsApp. Vem com painel para você atualizar.</small></span></label>
+                        <label class="opcao opcao-tipo"><input type="radio" name="tipo" value="Loja virtual completa"><span><em>Pagamento no site</em><strong>Loja virtual completa</strong><small>Carrinho e pagamento no próprio site, por Pix ou cartão, sem precisar conversar. Também vem com painel.</small></span></label>
+                        <label class="opcao opcao-tipo"><input type="radio" name="tipo" value="Ainda não sei"><span><em>A gente decide junto</em><strong>Ainda não sei</strong><small>Me conta como você vende hoje e eu te ajudo a escolher o melhor caminho.</small></span></label>
+                    </div>
+                    <div class="ja-vem">
+                        <p><strong>Todo site vem</strong></p>
+                        <ul>
+                            <li>Aparecendo no Google</li>
+                            <li>Com domínio próprio, ex.: seunegocio.com.br</li>
+                            <li>Com endereço, mapa e horário</li>
+                            <li>Com botão para o seu WhatsApp</li>
+                            <li>Com hospedagem</li>
+                            <li>Com segurança e suporte</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="orc-bloco" aria-labelledby="bloco-3">
+                    <h2 id="bloco-3"><span aria-hidden="true">3</span> Quer algo a mais? <small>opcional, marque quantos quiser</small></h2>
+                    <fieldset class="monte-grupo">
+                        <legend>Para vender mais</legend>
+                        <div class="monte-opcoes">
+                            <label class="opcao"><input type="checkbox" value="Cupons de desconto"><span><strong>Cupons de desconto</strong><small>Código para datas especiais ou para a primeira compra</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Ofertas com contagem regressiva"><span><strong>Ofertas com contagem regressiva</strong><small>Promoção que acaba no dia e na hora que você escolher</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Cartão fidelidade digital"><span><strong>Cartão fidelidade digital</strong><small>A cada compra o cliente junta pontos e ganha um prêmio</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Avaliações de clientes"><span><strong>Avaliações de clientes</strong><small>Estrelas e comentários de quem já comprou</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Aviso de “chegou”"><span><strong>Aviso de “chegou”</strong><small>O cliente pede para ser avisado quando o produto voltar</small></span></label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="monte-grupo">
+                        <legend>Para atender melhor</legend>
+                        <div class="monte-opcoes">
+                            <label class="opcao"><input type="checkbox" value="Agendamento online"><span><strong>Agendamento online</strong><small>Horários para consulta, banho e tosa, aula, visita…</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Orçamento por lista"><span><strong>Orçamento por lista</strong><small>O cliente junta os itens e você responde com o preço</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Calculadora sob medida"><span><strong>Calculadora sob medida</strong><small>De obra, de ração, de medidas: o que fizer sentido</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Cardápio digital com QR Code"><span><strong>Cardápio digital com QR Code</strong><small>Para mesa, balcão ou delivery</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Atendente virtual"><span><strong>Atendente virtual</strong><small>Responde as dúvidas mais comuns a qualquer hora</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Entrega com taxa por bairro"><span><strong>Entrega com taxa por bairro</strong><small>O site calcula o frete e o horário de entrega</small></span></label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="monte-grupo">
+                        <legend>Para cuidar do negócio</legend>
+                        <div class="monte-opcoes">
+                            <label class="opcao"><input type="checkbox" value="Painel para atualizar o site"><span><strong>Painel para atualizar o site</strong><small>Mude textos, fotos e preços sozinho, pelo celular</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Controle de estoque"><span><strong>Controle de estoque</strong><small>Avisa quando um produto está acabando</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Pedidos e relatórios"><span><strong>Pedidos e relatórios</strong><small>Veja o que mais vende e o que falta entregar</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Cadastro de clientes"><span><strong>Cadastro de clientes</strong><small>Lista de contatos para avisar de promoções</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Área do cliente"><span><strong>Área do cliente</strong><small>O cliente entra e vê os pedidos que já fez</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Fotos do Instagram no site"><span><strong>Fotos do Instagram no site</strong><small>As últimas postagens aparecem sozinhas</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Blog de dicas"><span><strong>Blog de dicas</strong><small>Textos que ajudam você a aparecer no Google</small></span></label>
+                        </div>
+                    </fieldset>
+                    <p class="outra-ideia">Tem outra ideia? Escreva nas observações: se dá para fazer, eu faço.</p>
+                </section>
+
+                <section class="orc-bloco" aria-labelledby="bloco-4">
+                    <h2 id="bloco-4"><span aria-hidden="true">4</span> Quer contar mais alguma coisa?</h2>
+                    <label class="campo campo-largo">Observações
+                        <textarea name="obs" placeholder="Ex.: já tenho as fotos dos produtos, quero o site antes do Natal…"></textarea>
+                    </label>
+                </section>
+            </form>
+
+            <aside class="orc-resumo" id="resumo" aria-labelledby="resumo-titulo">
+                <p class="resumo-titulo" id="resumo-titulo">Seu pedido</p>
+                <p class="resumo-loja" id="resumo-loja">Orçamento de site</p>
+                <p class="resumo-tipo" id="resumo-tipo" hidden></p>
+                <ul class="resumo-lista" id="resumo-lista" aria-live="polite"></ul>
+                <p class="resumo-vazio" id="resumo-vazio">Nada escolhido ainda. Tudo bem: dá para pedir assim mesmo e a
+                    gente conversa.</p>
+                <p class="resumo-sempre"><strong>Todo site vem com:</strong> Google, domínio próprio, endereço, mapa e
+                    horário, botão do WhatsApp, hospedagem, segurança e suporte.</p>
+                <div class="resumo-botoes">
+                    <a class="botao botao-whats" id="enviar-whats" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>
+                        Enviar pelo WhatsApp
+                    </a>
+                    <a class="botao botao-lima" id="enviar-email" href="#">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m3 7 9 6 9-6"/></svg>
+                        Enviar por e-mail
+                    </a>
+                </div>
+                <p class="resumo-nota">Nada é enviado sozinho: a mensagem abre pronta para você conferir e mandar.</p>
+            </aside>
+        </div>
+    </main>
+
+    <div class="orc-barra" id="orc-barra">
+        <span id="barra-texto">Nada escolhido ainda</span>
+        <a class="botao botao-lima" href="#resumo">Enviar pedido ↓</a>
+    </div>
+
+    <footer class="rodape-simples">
+        <p>© <span id="ano">2026</span> Thiago Dias Jardim</p>
+        <a href="/">Ver o portfólio</a>
+    </footer>
+
+    <script src="/javascript/config.js?v=6"></script>
+    <script src="/javascript/orcamento.js?v=8" defer></script>
+</body>
+
+</html>

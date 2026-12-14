@@ -1,318 +1,237 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio de Thiago Dias, 
-    estudante de Engenharia de Software e desenvolvedor backend Java.">
-    <title>Thiago Dias | FullStack Developer</title>
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="icon" type="image/x-icon" href="./img/letra-d.png">
+    <title>Thiago Jardim | Desenvolvedor de sites e sistemas</title>
+    <meta name="description"
+        content="Thiago Jardim é desenvolvedor e cria sites e sistemas para negócios do Vale do Aço e do Jequitinhonha: catálogo, pedido no WhatsApp, agendamento online e painel para atualizar sozinho.">
+    <meta property="og:title" content="Thiago Jardim | Desenvolvedor de sites e sistemas">
+    <meta property="og:description"
+        content="Sites feitos sob medida para lojas, clínicas e profissionais do interior de Minas: catálogo, pedido no WhatsApp, agendamento e painel para você mesmo atualizar.">
+    <meta property="og:image" content="https://thiagojardim.dev/img/projetos/encaixe-desk.jpg">
+    <meta name="theme-color" content="#f3f0e7">
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
 
-    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.23/dist/lenis.css">
-    <script src="https://unpkg.com/lenis@1.3.23/dist/lenis.min.js"></script>
-    <script>new Lenis({ autoRaf: true, autoToggle: true, anchors: true, allowNestedScroll: true, naiveDimensions: true, stopInertiaOnNavigate: true })</script>
-
-    <script src="https://cdn.jsdelivr.net/npm/animejs/dist/bundles/anime.umd.min.js"></script>
-    <script>
-        const { animate } = anime;
-    </script>
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css?v=9">
 </head>
 
 <body>
+    <a class="pular" href="#projetos">Pular para os projetos</a>
 
-    <header class="header">
-        <div class="logo">
-            <h3 class="dias">
-                <a class="logo-link" href="#home">thiagodiasdev</a>
-            </h3>
-        </div>
-
-        <nav class="nav-links">
-            <a class="nav-link" href="#home">Home</a>
-            <a class="nav-link" href="#skills">Skills</a>
-            <a class="nav-link" href="#projetos">Projetos</a>
-            <a class="nav-link" href="#contato">Contato</a>
+    <header class="topo">
+        <a class="marca" href="#inicio" aria-label="Thiago Jardim, início">
+            <span class="marca-selo" aria-hidden="true">tj</span>
+            <span class="marca-nome">Thiago Jardim<small>Desenvolvedor</small></span>
+        </a>
+        <nav class="menu" aria-label="Seções">
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#como-funciona">Como funciona</a>
         </nav>
-
+        <a class="botao botao-pequeno" href="/orcamento">Quero um site</a>
     </header>
 
-    <main class="principal">
-
-        <section class="hero" id="home">
-            <div class="div-hero">
-
-                <div class="hero-titulo">
-                    <h3 class="text-thiago">THIAGO DIAS</h3>
-                </div>
-
-                <p class="hero-label">Desenvolvedor FullStack</p>
-
-                <p class="hero-descricao">
-                    Estudante de Engenharia de Software, apaixonado por desenvolvimento
-                    e tecnologias que transformam ideias em soluções eficientes.
+    <main>
+        <!-- ============ INÍCIO ============ -->
+        <section class="hero" id="inicio">
+            <div class="hero-texto">
+                <p class="etiqueta"><span class="ponto" aria-hidden="true"></span> Agenda aberta para novos projetos</p>
+                <h1>Seu negócio aberto até quando a <mark class="marcador">porta está fechada.</mark></h1>
+                <p class="hero-sub">
+                    Eu crio o site do seu negócio do jeito que ele funciona: catálogo e pedido pelo WhatsApp para a
+                    loja, agendamento online para o consultório, e um painel para você mesmo atualizar quando quiser.
                 </p>
-
-                <div class="hero-btns">
-                    <a class="btn-primary" href="#projetos">Projetos</a>
-                    <a class="btn-secondary" href="https://github.com/teagozz" target="_blank"
-                        rel="noopener noreferrer">
-                        <i class="fa-brands fa-github"></i> GitHub
-                    </a>
+                <div class="hero-botoes">
+                    <a class="botao" href="/orcamento">Quero um site assim</a>
+                    <a class="botao botao-linha" href="#projetos">Ver os projetos <span aria-hidden="true">↓</span></a>
                 </div>
+                <ul class="hero-fatos">
+                    <li><strong>7</strong> demonstrações para testar agora</li>
+                    <li><strong>0</strong> modelos prontos: cada site é feito do zero</li>
+                </ul>
+            </div>
 
+            <div class="hero-vitrine" aria-hidden="true">
+                <figure class="celular celular-1"><img src="./img/projetos/drogaria-cel.jpg" alt="" width="390"
+                        height="844"></figure>
+                <figure class="celular celular-2"><img src="./img/projetos/encaixe-cel.jpg" alt="" width="390"
+                        height="844"></figure>
+                <figure class="celular celular-3"><img src="./img/projetos/kanteiro-cel.jpg" alt="" width="390"
+                        height="844"></figure>
+                <p class="bilhete">feito aqui<br>no interior de Minas</p>
             </div>
         </section>
 
-        <section class="apresentacao-container glass">
-            <h2 class="titulo">Sobre mim</h2>
-            <p class="apresentacao-texto">
-                Olá! Me chamo <strong class="strong">Thiago Dias</strong>, desenvolvedor <strong
-                    class="strong">FullStack</strong> apaixonado por construir experiências web modernas, funcionais e
-                centradas no usuário. <br><br>
-                Minha prioridade é transformar ideias em soluções digitais de alto impacto, unindo código limpo, lógica
-                eficiente e uma excelente experiência de uso. No ecossistema <strong class="strong">front-end</strong>,
-                busco criar interfaces dinâmicas e intuitivas. Já no <strong class="strong">back-end</strong>, concentro
-                meus esforços no desenvolvimento de <strong class="strong">APIs REST</strong> robustas e escaláveis,
-                utilizando tecnologias como <strong class="strong">Java</strong>, <strong class="strong">Spring
-                    Boot</strong> e <strong class="strong">PostgreSQL</strong>.<br><br>
-                Com um perfil analítico e facilidade para aprender novos conceitos rapidamente, estou sempre em busca de
-                desafios que exijam criatividade na resolução de problemas, foco em boas práticas de programação e
-                evolução contínua na engenharia de software.
-            </p>
-        </section>
-
-        <section class="skills-container glass" id="skills">
-            <h2 class="titulo">O que uso</h2>
-
-            <div class="skills-group">
-                <h3 class="sb-skills">Desenvolvimento</h3>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i class="devicon-java-plain colored"></i>
-                        <span>Java</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-javascript-plain colored"></i>
-                        <span>JavaScript</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-html5-plain colored"></i>
-                        <span>HTML</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-css3-plain colored"></i>
-                        <span>CSS</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-spring-plain colored"></i>
-                        <span>Spring Boot</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-nodejs-plain colored"></i>
-                        <span>Node.js</span>
-                    </div>
-
-                </div>
+        <div class="faixa" aria-hidden="true">
+            <div class="faixa-trilho">
+                <span>Catálogo com fotos e preços</span><span>✺</span><span>Pedido pelo WhatsApp</span><span>✺</span><span>Pix e cartão</span><span>✺</span><span>Painel para você atualizar</span><span>✺</span><span>Agendamento online</span><span>✺</span><span>Aparece no Google</span><span>✺</span><span>Domínio próprio</span><span>✺</span><span>Cupom e cartão fidelidade</span><span>✺</span>
+                <span>Catálogo com fotos e preços</span><span>✺</span><span>Pedido pelo WhatsApp</span><span>✺</span><span>Pix e cartão</span><span>✺</span><span>Painel para você atualizar</span><span>✺</span><span>Agendamento online</span><span>✺</span><span>Aparece no Google</span><span>✺</span><span>Domínio próprio</span><span>✺</span><span>Cupom e cartão fidelidade</span><span>✺</span>
             </div>
+        </div>
 
-            <div class="skills-group">
-                <h3 class="sb-skills">Ferramentas</h3>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <i class="devicon-insomnia-plain colored"></i>
-                        <span>Insomnia</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-postman-plain colored"></i>
-                        <span>Postman</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-mysql-plain colored"></i>
-                        <span>MySql</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-postgresql-plain colored"></i>
-                        <span>PostgreSQL</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-github-original" style="color: var(--text-muted);"></i>
-                        <span>GitHub</span>
-                    </div>
-                    <div class="skill-card">
-                        <i class="devicon-git-plain colored"></i>
-                        <span>Git</span>
-                    </div>
+        <!-- ============ SOBRE ============ -->
+        <section class="secao sobre" id="sobre">
+            <figure class="sobre-foto">
+                <img src="./img/thiago.jpg" alt="Foto de Thiago Jardim" width="750" height="900">
+            </figure>
+            <div class="sobre-texto">
+                <p class="numero">01</p>
+                <h2>Prazer, Thiago.</h2>
+                <p>Sou estudante de Engenharia de Software e trabalho com tecnologia no dia a dia. Comecei a fazer sites
+                    para lojas da região porque vi muito comércio bom que só existe no Instagram, e cliente que desiste
+                    de perguntar o preço por mensagem.</p>
+                <p>Cuido de tudo: o visual, o catálogo, o painel e o servidor. Por trás uso Next.js e React no site, e
+                    Java com Spring Boot e PostgreSQL quando o projeto pede um sistema mais robusto.</p>
+                <ul class="tecnologias" aria-label="Tecnologias">
+                    <li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Java</li><li>Spring Boot</li>
+                    <li>PostgreSQL</li><li>Git</li>
+                </ul>
+                <div class="outros">
+                    <p>Código dos projetos no GitHub</p>
+                    <a href="https://github.com/thiagojardimdev/porteira-pet" target="_blank" rel="noopener noreferrer">Porteira Pet &amp; Agro ↗</a>
+                    <a href="https://github.com/thiagojardimdev/dr-lucas-ferraz" target="_blank" rel="noopener noreferrer">Dr. Lucas Ferraz ↗</a>
+                    <a href="https://github.com/thiagojardimdev/vale-viver" target="_blank" rel="noopener noreferrer">Vale Viver ↗</a>
+                    <a href="https://github.com/thiagojardimdev/clinica-encaixe" target="_blank" rel="noopener noreferrer">Clínica Encaixe ↗</a>
+                    <a href="https://github.com/thiagojardimdev/casa-firme" target="_blank" rel="noopener noreferrer">Casa Firme ↗</a>
+                    <a href="https://github.com/thiagojardimdev/kanteiro" target="_blank" rel="noopener noreferrer">Kanteiro ↗</a>
+                    <a href="https://github.com/thiagojardimdev" target="_blank" rel="noopener noreferrer">Todos os
+                        repositórios ↗</a>
                 </div>
             </div>
         </section>
 
-        <section class="projetos-container glass" id="projetos">
-            <h2 class="titulo">Projetos</h2>
-            <div class="projetos-grid">
+        <!-- ============ PROJETOS ============ -->
+        <section class="secao" id="projetos">
+            <header class="secao-topo">
+                <p class="numero">02</p>
+                <h2>Projetos</h2>
+                <p class="secao-sub">Sites de demonstração que criei para mostrar o que um negócio da região pode ter, cada um com visual próprio e pensado para o jeito de cada um vender. Abra, navegue e teste: é assim que o seu vai funcionar.</p>
+                <p class="aviso-demo">Os negócios destas demonstrações são fictícios, criados para mostrar o meu trabalho. A exceção é a Drogaria Oliveiras: uma demonstração feita para a farmácia, que não é o site oficial dela.</p>
+            </header>
 
-                <div class="projeto">
-                    <h3 class="subtitulo">Newsletter - Desafio eFront</h3>
-                    <p class="descricao">
-                        Landing page de newsletter moderna e responsiva, desenvolvida com HTML, CSS e JavaScript.<br>
-                        Possui validação inteligente de formulários em tempo real, manipulação de modais de sucesso ou
-                        erro, e layout adaptável.
-                    </p>
-                    <div class="projeto-links">
-                        <a href="https://github.com/teagozz/Newsletter--LandingPage" target="_blank"
-                            rel="noopener noreferrer">
-                            <i class="fa-brands fa-github"></i> Repositório
-                        </a>
-                        <a href="https://teagozz.github.io/Newsletter--LandingPage/" target="_blank"
-                            rel="noopener noreferrer">
-                            <i class="fa-brands fa-github"></i> Site
-                        </a>
+            <div class="casos">
+                <article class="caso" style="--cor: #1f7a3a; --cor-clara: #fde6b0;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Clínica Encaixe</span></div>
+                            <img src="/img/projetos/encaixe-desk.jpg" alt="Página inicial do site da Clínica Encaixe" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/encaixe-cel.jpg" alt="Site da Clínica Encaixe no celular" loading="lazy" width="390" height="844"></figure>
                     </div>
-                </div>
-
-                <div class="projeto">
-                    <h3 class="subtitulo">JordanShoes - Desafio eFront --- EM DESENVOLVIMENTO</h3>
-                    <p class="descricao">
-                        Uma landing page moderna e responsiva voltada para a exibição de tênis da linha Jordan. O
-                        projeto foi desenvolvido com foco em performance, acessibilidade e renderização dinâmica de
-                        dados via JavaScript assíncrono (Fetch API) utilizando dados em formato JSON.
-                    </p>
-
-                    <div class="projeto-links">
-                        <a href="https://github.com/teagozz/JordanShoes" target="_blank" rel="noopener noreferrer">
-                            <i class="fa-brands fa-github"></i> Repositório
-                        </a>
-                        <a href="https://teagozz.github.io/JordanShoes" target="_blank" rel="noopener noreferrer">
-                            <i class="fa-brands fa-github"></i> Site
-                        </a>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Desenvolvimento infantil · clínica fictícia</p>
+                        <h3>Clínica Encaixe</h3>
+                        <p>Especialidades para crianças e adolescentes, com um quebra-cabeça que se monta no topo, equipe em carrossel e a trilha do atendimento que se desenha com a rolagem.</p>
+                        <p class="caso-destaque"><span>Destaque</span> “Por onde começar?”: a família marca o que observa na criança e vê quais especialidades costumam ajudar, com a mensagem pronta para o WhatsApp.</p>
+                        <a class="caso-link" href="https://clinica-encaixe.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
                     </div>
-                </div>
-                <div class="projeto">
-                    <h3 class="subtitulo">API Teste em JAVA --- EM DESENVOLVIMENTO</h3>
-                    <p class="descricao">
-                        Uma landing page moderna e responsiva voltada para a exibição de tênis da linha Jordan. O
-                        projeto foi desenvolvido com foco em performance, acessibilidade e renderização dinâmica de
-                        dados via JavaScript assíncrono (Fetch API) utilizando dados em formato JSON.
-                    </p>
+                </article>
 
-                    <div class="projeto-links">
-                        <a href="https://github.com/teagozz/Projeto-Web-API-Java-SpringBoot" target="_blank"
-                            rel="noopener noreferrer">
-                            <i class="fa-brands fa-github"></i> Repositório
-                        </a>
-                        <a href="" target="_blank" rel="noopener noreferrer">
-                            <i class="fa-brands fa-github"></i> Site --- Ainda não disponível
-                        </a>
+                <article class="caso caso-invertido" style="--cor: #0f4b45; --cor-clara: #e8dcc2;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Vale Viver</span></div>
+                            <img src="/img/projetos/valeviver-desk.jpg" alt="Página inicial do site da Vale Viver" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/valeviver-cel.jpg" alt="Site da Vale Viver no celular" loading="lazy" width="390" height="844"></figure>
                     </div>
-                </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Saúde integrativa · clínica fictícia</p>
+                        <h3>Vale Viver</h3>
+                        <p>Clínica multiprofissional em verde e dourado: o relevo do vale se desenha na entrada e o manifesto acende palavra por palavra enquanto a pessoa rola a página.</p>
+                        <p class="caso-destaque"><span>Destaque</span> Roda Viver: a pessoa dá uma nota para seis áreas da saúde, a roda muda de forma na hora e o site indica quais profissionais podem ajudar.</p>
+                        <a class="caso-link" href="https://vale-viver.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
 
-                <div class="projeto">
-                    <h3 class="subtitulo">JARDELLE — Em Desenvolvimento</h3>
-                    <p class="descricao">
-                        Site vitrine de uma loja de semijoias, desenvolvido com HTML, CSS e JavaScript,
-                        focado em design responsivo e experiência do usuário.
-                    </p>
-                    <a href="" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-github"></i> Repositório (em breve)
-                    </a>
-                </div>
+                <article class="caso" style="--cor: #6b2fb3; --cor-clara: #eadcff;">
+                    <div class="caso-telas">
+                        <div class="navegador">
+                            <div class="navegador-barra"><i></i><i></i><i></i><span>Demonstração · Drogaria Oliveiras</span></div>
+                            <img src="/img/projetos/drogaria-desk.jpg" alt="Página inicial do site da Drogaria Oliveiras" loading="lazy" width="1200" height="750">
+                        </div>
+                        <figure class="celular celular-caso"><img src="/img/projetos/drogaria-cel.jpg" alt="Site da Drogaria Oliveiras no celular" loading="lazy" width="390" height="844"></figure>
+                    </div>
+                    <div class="caso-texto">
+                        <p class="caso-tipo">Farmácia · Coronel Murta</p>
+                        <h3>Drogaria Oliveiras</h3>
+                        <p>Busca por sintoma e categoria (dor e febre, gripe, infantil, uso contínuo), serviços da farmácia e mapa para chegar.</p>
+                        <p class="caso-destaque"><span>Destaque</span> Regras da Anvisa no próprio catálogo: remédio que exige receita aparece sem preço e com orientação para falar com a farmacêutica.</p>
+                        <a class="caso-link" href="https://drogaria-oliveiras.vercel.app" target="_blank" rel="noopener noreferrer">Testar a demonstração <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </div>
 
-                <div class="projeto">
-                    <h3 class="subtitulo">API Controle Financeiro — Em Desenvolvimento</h3>
-                    <p class="descricao">
-                        API REST com Java e Spring Boot para gerenciar transações financeiras
-                        (CRUD), autenticação JWT e PostgreSQL.
-                    </p>
-                    <a href="" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-github"></i> Repositório (em breve)
-                    </a>
-                </div>
-
+            <div class="ver-todos">
+                <p>Tem também um consultório de dentista com agenda online, pet shop e agro, e duas lojas de material de construção.</p>
+                <a class="botao botao-linha" href="/projetos">Ver todos os projetos <span aria-hidden="true">→</span></a>
             </div>
         </section>
 
-        <!-- <section class="experiencias glass">
-            <h2 class="titulo">Experiências Profissionais</h2>
-            <div class="experiencias-grid">
-
-                <div class="experiencia">
-                    <h3 class="subtitulo">
-                        Analista de Tecnologia Junior - Colégio Padre de Man<br>
-                        <small>Julho de 2026 - Atualmente</small>
-                    </h3>
-                    <p class="descricao">
-                        Atuação no suporte técnico a estações de trabalho, redes e infraestrutura de TI corporativa e
-                        acadêmica. Responsável pela configuração e manutenção de servidores (Windows, Linux e Cloud),
-                        ativos de rede (Switches, Storages, fibra óptica), CFTV e telefonia. Execução de troubleshooting
-                        e diagramação de redes para mitigação de incidentes. Apoio à gestão na implementação de
-                        certificados digitais e plataformas de ensino, além do controle patrimonial de ativos e suporte
-                        audiovisual a eventos.
-                    </p>
-                </div>
-
-                <div class="experiencia">
-                    <h3 class="subtitulo">
-                        Técnico de TI — Hospital e Maternidade Vital Brazil<br>
-                        <small>Outubro de 2025 - Junho de 2026</small>
-                    </h3>
-                    <p class="descricao">
-                        Suporte técnico, atendimento de chamados, suporte remoto e apoio à
-                        infraestrutura de TI hospitalar. Implementação de sistemas, treinamentos
-                        operacionais e modernização dos serviços tecnológicos.
-                    </p>
-                </div>
-
-                <div class="experiencia">
-                    <h3 class="subtitulo">
-                        Operador de Sistemas — Edy Fashion<br>
-                        <small>Fevereiro de 2022 - Abril de 2024</small>
-                    </h3>
-                    <p class="descricao">
-                        Controle de estoque via SIG, lançamento de notas fiscais e boletos,
-                        cadastro de produtos e clientes, movimentação de mercadorias (FIFO).
-                    </p>
-                </div>
-
-            </div>
-        </section> -->
+        <!-- ============ COMO FUNCIONA ============ -->
+        <section class="secao secao-papel" id="como-funciona">
+            <header class="secao-topo">
+                <p class="numero">03</p>
+                <h2>Como funciona</h2>
+            </header>
+            <ol class="passos">
+                <li>
+                    <span class="passo-n">1</span>
+                    <h3>A gente conversa</h3>
+                    <p>Entendo o que você vende, quem compra e o que mais te pergunta no balcão.</p>
+                </li>
+                <li>
+                    <span class="passo-n">2</span>
+                    <h3>Você vê o site pronto</h3>
+                    <p>Monto uma demonstração com as cores e os produtos ou serviços do seu negócio antes de você decidir.</p>
+                </li>
+                <li>
+                    <span class="passo-n">3</span>
+                    <h3>Ajustes e publicação</h3>
+                    <p>Acertamos os detalhes, cadastro os produtos e o site vai para o ar com o seu nome.</p>
+                </li>
+                <li>
+                    <span class="passo-n">4</span>
+                    <h3>Suporte de perto</h3>
+                    <p>Hospedagem, cópia de segurança e ajuda quando precisar. Sou daqui, é só chamar.</p>
+                </li>
+            </ol>
+        </section>
 
     </main>
 
-    <footer class="footer">
-        <section class="contato-container" id="contato">
-            <h2 class="titulo">Entre em Contato!</h2>
-            <p class="contato-texto">Sinta-se livre para entrar em contato comigo através de qualquer link abaixo:</p>
-            <div class="sociais-footer">
-                <a class="sociais" id="email" href="mailto:forbusinessthiago@gmail.com" target="_blank"
-                    rel="noopener noreferrer"><i class="fa-solid fa-envelope"></i>E-mail
-                </a>
-                <a class="sociais" id="linkedin" href="https://www.linkedin.com/in/thiagodjardim/" target="_blank"
-                    rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i>LinkedIn
-                </a>
-                <a class="sociais" id="instagram" href="https://www.instagram.com/thiagodiasdev/" target="_blank"
-                    rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i>Instagram
-                </a>
-                <a class="sociais" id="github" href="https://github.com/teagozz" target="_blank"
-                    rel="noopener noreferrer"><i class="fa-brands fa-github"></i>GitHub
-                </a>
+    <!-- ============ CONTATO ============ -->
+    <footer class="rodape" id="contato">
+        <div class="rodape-cta">
+            <h2>Vamos colocar <br>seu negócio na internet?</h2>
+            <p>Marque o que o seu negócio precisa e receba o orçamento pelo WhatsApp ou por e-mail, sem
+                compromisso.</p>
+            <div class="rodape-botoes">
+                <a class="botao botao-lima" href="/orcamento">Montar meu orçamento</a>
+                <a class="botao botao-linha-clara" href="https://wa.me/5531983202569?text=Oi%2C%20Thiago!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20site%20para%20o%20meu%20neg%C3%B3cio."
+                    target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
             </div>
-
-        </section>
-
-        <p class="copy">&copy; 2025 <a href="https://www.linkedin.com/in/thiagodjardim/" target="_blank"
-                rel="noopener noreferrer">Thiago Dias Jardim</a>. Todos os direitos reservados.
-        </p>
-
+        </div>
+        <div class="rodape-base">
+            <p>© <span id="ano">2026</span> Thiago Dias Jardim</p>
+            <nav aria-label="Redes">
+                <a href="mailto:forbusinessthiago@gmail.com">E-mail</a>
+                <a href="https://www.instagram.com/thiagodiasdev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.linkedin.com/in/thiagodjardim/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/thiagojardimdev" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </nav>
+        </div>
     </footer>
 
-    <script type="module" src="./javascript/script.js"></script>
+    <script src="./javascript/config.js?v=6"></script>
+    <script src="./javascript/script.js?v=6" defer></script>
 </body>
 
 </html>
