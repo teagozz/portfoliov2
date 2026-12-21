@@ -4,6 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/javascript/idioma.js?v=1"></script>
+    <link rel="alternate" hreflang="pt-BR" href="https://www.thiagojardim.dev/orcamento">
+    <link rel="alternate" hreflang="en" href="https://www.thiagojardim.dev/en/quote">
+    <link rel="alternate" hreflang="x-default" href="https://www.thiagojardim.dev/orcamento">
     <title>Monte o seu site | Thiago Jardim, desenvolvedor</title>
     <meta name="description"
         content="Marque o que o seu negócio precisa e receba o orçamento do site pelo WhatsApp ou por e-mail, sem compromisso.">
@@ -19,7 +23,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="/css/style.css?v=9">
+    <link rel="stylesheet" href="/css/style.css?v=10">
 </head>
 
 <body>
@@ -28,7 +32,13 @@
             <span class="marca-selo" aria-hidden="true">tj</span>
             <span class="marca-nome">Thiago Jardim<small>Desenvolvedor</small></span>
         </a>
-        <a class="voltar" href="/">← Voltar ao portfólio</a>
+        <div class="topo-fim">
+            <nav class="idioma" aria-label="Idioma">
+                <a href="/orcamento" lang="pt-BR" hreflang="pt-BR" data-idioma="pt" aria-current="true" aria-label="Português">PT</a>
+                <a href="/en/quote" lang="en" hreflang="en" data-idioma="en" aria-label="English">EN</a>
+            </nav>
+            <a class="voltar" href="/">← Voltar ao portfólio</a>
+        </div>
     </header>
 
     <main class="orc">
@@ -160,8 +170,8 @@
         <a href="/">Ver o portfólio</a>
     </footer>
 
-    <script src="/javascript/config.js?v=6"></script>
-    <script src="/javascript/orcamento.js?v=8" defer></script>
+    <script src="/javascript/config.js?v=7"></script>
+    <script src="/javascript/orcamento.js?v=9" defer></script>
 </body>
 
 </html>

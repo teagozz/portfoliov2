@@ -1,7 +1,42 @@
 // Página "Monte o site do seu negócio": junta o que foi marcado numa mensagem
 // e abre o WhatsApp ou o e-mail com ela pronta. Nada é enviado a um servidor.
 
-const { whatsapp, email } = window.CONTATO || {};
+const contato = window.CONTATO || {};
+const INGLES = document.documentElement.lang === "en";
+const whatsapp = contato.whatsapp;
+const email = INGLES ? contato.emailIngles || contato.email : contato.email;
+
+const T = INGLES
+  ? {
+      ola: "Hi Thiago! I saw your portfolio and I'd like a quote for a website.",
+      nome: "My name",
+      negocio: "Business",
+      cidade: "City",
+      ramo: "What I sell or do",
+      tipo: "Type of site",
+      extras: "Extras I'm interested in:",
+      obs: "Notes",
+      sitePara: "Website for",
+      semNome: "Website quote",
+      extra: ["extra", "extras"],
+      nada: "Nothing picked yet",
+      assunto: "Website quote",
+    }
+  : {
+      ola: "Oi, Thiago! Vi seu portfólio e quero um orçamento de site.",
+      nome: "Meu nome",
+      negocio: "Negócio",
+      cidade: "Cidade",
+      ramo: "O que vende ou faz",
+      tipo: "Tipo de site",
+      extras: "Extras que me interessam:",
+      obs: "Observações",
+      sitePara: "Site para",
+      semNome: "Orçamento de site",
+      extra: ["extra", "extras"],
+      nada: "Nada escolhido ainda",
+      assunto: "Orçamento de site",
+    };
 
 const form = document.getElementById("orc-form");
 const lista = document.getElementById("resumo-lista");
@@ -19,17 +54,17 @@ document.getElementById("ano").textContent = new Date().getFullYear();
 const campo = (nome) => form.elements[nome].value.trim();
 
 function montarMensagem(tipo, itens) {
-  const linhas = ["Oi, Thiago! Vi seu portfólio e quero um orçamento de site."];
+  const linhas = [T.ola];
   const sobre = [
-    campo("nome") && `Meu nome: ${campo("nome")}`,
-    campo("loja") && `Negócio: ${campo("loja")}`,
-    campo("cidade") && `Cidade: ${campo("cidade")}`,
-    campo("ramo") && `O que vende ou faz: ${campo("ramo")}`,
+    campo("nome") && `${T.nome}: ${campo("nome")}`,
+    campo("loja") && `${T.negocio}: ${campo("loja")}`,
+    campo("cidade") && `${T.cidade}: ${campo("cidade")}`,
+    campo("ramo") && `${T.ramo}: ${campo("ramo")}`,
   ].filter(Boolean);
   if (sobre.length) linhas.push("", ...sobre);
-  if (tipo) linhas.push("", `Tipo de site: ${tipo}`);
-  if (itens.length) linhas.push("", "Extras que me interessam:", ...itens.map((i) => `• ${i}`));
-  if (campo("obs")) linhas.push("", `Observações: ${campo("obs")}`);
+  if (tipo) linhas.push("", `${T.tipo}: ${tipo}`);
+  if (itens.length) linhas.push("", T.extras, ...itens.map((i) => `• ${i}`));
+  if (campo("obs")) linhas.push("", `${T.obs}: ${campo("obs")}`);
   return linhas.join("\n");
 }
 
@@ -53,15 +88,15 @@ function atualizar() {
   const nomeLoja = campo("loja");
   const cidade = campo("cidade");
   loja.textContent = nomeLoja
-    ? `Site para ${nomeLoja}${cidade ? `, ${cidade}` : ""}`
-    : "Orçamento de site";
+    ? `${T.sitePara} ${nomeLoja}${cidade ? `, ${cidade}` : ""}`
+    : T.semNome;
 
   const qtd = itens.length;
-  const extras = qtd ? `${qtd} ${qtd === 1 ? "extra" : "extras"}` : "";
-  barraTexto.textContent = [tipo, extras].filter(Boolean).join(" · ") || "Nada escolhido ainda";
+  const extras = qtd ? `${qtd} ${qtd === 1 ? T.extra[0] : T.extra[1]}` : "";
+  barraTexto.textContent = [tipo, extras].filter(Boolean).join(" · ") || T.nada;
 
   const mensagem = montarMensagem(tipo, itens);
-  const assunto = nomeLoja ? `Orçamento de site: ${nomeLoja}` : "Orçamento de site";
+  const assunto = nomeLoja ? `${T.assunto}: ${nomeLoja}` : T.assunto;
   botaoEmail.href = `mailto:${email}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(mensagem)}`;
   if (whatsapp) {
     botaoWhats.href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(mensagem)}`;

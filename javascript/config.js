@@ -4,4 +4,6 @@
 window.CONTATO = {
   whatsapp: "5531983202569",
   email: "forbusinessthiago@gmail.com",
+  // E-mail da versão em inglês (/en), o mesmo da prospecção nos EUA.
+  emailIngles: "thiago@thiagojardim.dev",
 };

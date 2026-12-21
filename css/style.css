@@ -226,6 +226,43 @@ p {
   gap: 28px;
 }
 
+.topo-fim {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.idioma {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+}
+
+.idioma a {
+  display: grid;
+  place-items: center;
+  min-width: 38px;
+  min-height: 32px;
+  padding: 0 9px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--tinta-2);
+  transition: color 0.2s, background 0.2s;
+}
+
+.idioma a:hover {
+  color: var(--tinta);
+}
+
+.idioma a[aria-current="true"] {
+  background: var(--tinta);
+  color: var(--papel);
+}
+
 .menu a {
   font-size: 15px;
   font-weight: 500;

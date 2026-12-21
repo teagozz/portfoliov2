@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/javascript/idioma.js?v=1"></script>
+    <link rel="alternate" hreflang="pt-BR" href="https://www.thiagojardim.dev/orcamento">
+    <link rel="alternate" hreflang="en" href="https://www.thiagojardim.dev/en/quote">
+    <link rel="alternate" hreflang="x-default" href="https://www.thiagojardim.dev/orcamento">
+    <title>Build your website | Thiago Jardim, developer</title>
+    <meta name="description"
+        content="Check what your business needs and get a website quote by email or WhatsApp, no strings attached.">
+    <meta property="og:title" content="Build your website | Thiago Jardim, developer">
+    <meta property="og:description"
+        content="Check what your business needs and get a website quote by email or WhatsApp.">
+    <meta property="og:image" content="https://thiagojardim.dev/img/projetos/encaixe-desk.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta name="theme-color" content="#f3f0e7">
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css?v=10">
+</head>
+
+<body>
+    <header class="topo">
+        <a class="marca" href="/en" aria-label="Thiago Jardim, back to home">
+            <span class="marca-selo" aria-hidden="true">tj</span>
+            <span class="marca-nome">Thiago Jardim<small>Developer</small></span>
+        </a>
+        <div class="topo-fim">
+            <nav class="idioma" aria-label="Language">
+                <a href="/orcamento" lang="pt-BR" hreflang="pt-BR" data-idioma="pt" aria-label="Português">PT</a>
+                <a href="/en/quote" lang="en" hreflang="en" data-idioma="en" aria-current="true" aria-label="English">EN</a>
+            </nav>
+            <a class="voltar" href="/en">← Back to portfolio</a>
+        </div>
+    </header>
+
+    <main class="orc">
+        <header class="orc-topo">
+            <p class="etiqueta"><span class="ponto" aria-hidden="true"></span> Free quote, no strings attached</p>
+            <h1>Build the website for <mark class="marcador">your business.</mark></h1>
+            <p>Check what makes sense for your business and send me the list by email or WhatsApp. Not sure what to
+                pick? Leave it blank and we'll figure it out together.</p>
+        </header>
+
+        <div class="orc-grade">
+            <form class="orc-form" id="orc-form" novalidate>
+                <section class="orc-bloco" aria-labelledby="bloco-1">
+                    <h2 id="bloco-1"><span aria-hidden="true">1</span> About your business</h2>
+                    <div class="orc-campos">
+                        <label class="campo">Your name
+                            <input name="nome" type="text" autocomplete="name" placeholder="What should I call you?">
+                        </label>
+                        <label class="campo">Business name
+                            <input name="loja" type="text" autocomplete="organization" placeholder="e.g. Main Street Pet Supply, Dr. Ana Lee Dental">
+                        </label>
+                        <label class="campo">City
+                            <input name="cidade" type="text" autocomplete="address-level2" placeholder="e.g. Knoxville, TN">
+                        </label>
+                        <label class="campo">What you sell or do
+                            <input name="ramo" type="text" placeholder="e.g. lawn care, auto repair, therapy">
+                        </label>
+                    </div>
+                </section>
+
+                <section class="orc-bloco" aria-labelledby="bloco-2">
+                    <h2 id="bloco-2"><span aria-hidden="true">2</span> What kind of website?</h2>
+                    <div class="tipos" role="radiogroup" aria-labelledby="bloco-2">
+                        <label class="opcao opcao-tipo"><input type="radio" name="tipo" value="Business website"><span><em>Like Vale Viver and Clínica Encaixe</em><strong>Business website</strong><small>Shows who you are, what you do, photos, address and contact info. Great for clinics, therapists, contractors and other service pros.</small></span></label>
+                        <label class="opcao opcao-tipo"><input type="radio" name="tipo" value="Online catalog with ordering by message"><span><em>Like Porteira and Kanteiro</em><strong>Online catalog with ordering</strong><small>A catalog with photos and prices. Customers pick what they want and the order lands on your phone, ready to go. Comes with a dashboard to keep it updated.</small></span></label>
+                        <label class="opcao opcao-tipo"><input type="radio" name="tipo" value="Full online store"><span><em>Checkout on the site</em><strong>Full online store</strong><small>Cart and payment right on the site, by card or digital wallet, no back-and-forth needed. Also comes with a dashboard.</small></span></label>
+                        <label class="opcao opcao-tipo"><input type="radio" name="tipo" value="Not sure yet"><span><em>We'll decide together</em><strong>Not sure yet</strong><small>Tell me how you sell today and I'll help you choose the best option.</small></span></label>
+                    </div>
+                    <div class="ja-vem">
+                        <p><strong>Every website includes</strong></p>
+                        <ul>
+                            <li>A listing on Google</li>
+                            <li>Your own domain, e.g. yourbusiness.com</li>
+                            <li>Address, map and hours</li>
+                            <li>A button to call or message you</li>
+                            <li>Hosting</li>
+                            <li>Security and support</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="orc-bloco" aria-labelledby="bloco-3">
+                    <h2 id="bloco-3"><span aria-hidden="true">3</span> Want something extra? <small>optional, pick as many as you like</small></h2>
+                    <fieldset class="monte-grupo">
+                        <legend>To sell more</legend>
+                        <div class="monte-opcoes">
+                            <label class="opcao"><input type="checkbox" value="Discount coupons"><span><strong>Discount coupons</strong><small>Codes for holidays or a customer's first purchase</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Deals with a countdown"><span><strong>Deals with a countdown</strong><small>A sale that ends on the day and time you choose</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Digital loyalty card"><span><strong>Digital loyalty card</strong><small>Customers earn points with every purchase and get a reward</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Customer reviews"><span><strong>Customer reviews</strong><small>Stars and comments from people who already bought</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Back-in-stock alerts"><span><strong>Back-in-stock alerts</strong><small>Customers ask to be notified when a product is back</small></span></label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="monte-grupo">
+                        <legend>To serve customers better</legend>
+                        <div class="monte-opcoes">
+                            <label class="opcao"><input type="checkbox" value="Online booking"><span><strong>Online booking</strong><small>Time slots for appointments, grooming, classes, visits…</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Quote by list"><span><strong>Quote by list</strong><small>Customers gather the items and you reply with the price</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Custom calculator"><span><strong>Custom calculator</strong><small>For materials, pet food, measurements: whatever fits your business</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Digital menu with QR code"><span><strong>Digital menu with QR code</strong><small>For tables, the counter or delivery</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Virtual assistant"><span><strong>Virtual assistant</strong><small>Answers the most common questions at any hour</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Delivery fees by area"><span><strong>Delivery fees by area</strong><small>The site works out the delivery fee and time</small></span></label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="monte-grupo">
+                        <legend>To run your business</legend>
+                        <div class="monte-opcoes">
+                            <label class="opcao"><input type="checkbox" value="Dashboard to update the site"><span><strong>Dashboard to update the site</strong><small>Change text, photos and prices yourself, from your phone</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Inventory tracking"><span><strong>Inventory tracking</strong><small>Lets you know when a product is running low</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Orders and reports"><span><strong>Orders and reports</strong><small>See what sells most and what still needs to go out</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Customer list"><span><strong>Customer list</strong><small>Contacts you can reach about promotions</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Customer accounts"><span><strong>Customer accounts</strong><small>Customers log in and see their past orders</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Instagram photos on the site"><span><strong>Instagram photos on the site</strong><small>Your latest posts show up automatically</small></span></label>
+                            <label class="opcao"><input type="checkbox" value="Tips blog"><span><strong>Tips blog</strong><small>Articles that help you show up on Google</small></span></label>
+                        </div>
+                    </fieldset>
+                    <p class="outra-ideia">Have another idea? Write it in the notes: if it can be done, I'll build it.</p>
+                </section>
+
+                <section class="orc-bloco" aria-labelledby="bloco-4">
+                    <h2 id="bloco-4"><span aria-hidden="true">4</span> Anything else you'd like to tell me?</h2>
+                    <label class="campo campo-largo">Notes
+                        <textarea name="obs" placeholder="e.g. I already have photos of my products, I'd like the site before the holidays…"></textarea>
+                    </label>
+                </section>
+            </form>
+
+            <aside class="orc-resumo" id="resumo" aria-labelledby="resumo-titulo">
+                <p class="resumo-titulo" id="resumo-titulo">Your request</p>
+                <p class="resumo-loja" id="resumo-loja">Website quote</p>
+                <p class="resumo-tipo" id="resumo-tipo" hidden></p>
+                <ul class="resumo-lista" id="resumo-lista" aria-live="polite"></ul>
+                <p class="resumo-vazio" id="resumo-vazio">Nothing picked yet. That's fine: you can still send it and
+                    we'll talk.</p>
+                <p class="resumo-sempre"><strong>Every website includes:</strong> a Google listing, your own domain,
+                    address, map and hours, a contact button, hosting, security and support.</p>
+                <div class="resumo-botoes">
+                    <a class="botao botao-whats" id="enviar-whats" href="#" target="_blank" rel="noopener noreferrer" hidden>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>
+                        Send on WhatsApp
+                    </a>
+                    <a class="botao botao-lima" id="enviar-email" href="#">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m3 7 9 6 9-6"/></svg>
+                        Send by email
+                    </a>
+                </div>
+                <p class="resumo-nota">Nothing is sent automatically: the message opens ready for you to review and send.</p>
+            </aside>
+        </div>
+    </main>
+
+    <div class="orc-barra" id="orc-barra">
+        <span id="barra-texto">Nothing picked yet</span>
+        <a class="botao botao-lima" href="#resumo">Send request ↓</a>
+    </div>
+
+    <footer class="rodape-simples">
+        <p>© <span id="ano">2026</span> Thiago Dias Jardim</p>
+        <a href="/en">See the portfolio</a>
+    </footer>
+
+    <script src="/javascript/config.js?v=7"></script>
+    <script src="/javascript/orcamento.js?v=9" defer></script>
+</body>
+
+</html>
